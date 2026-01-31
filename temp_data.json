@@ -1,0 +1,13 @@
+{
+    "name": "Jane Doe",
+    "email": "jane@example.com",
+    "interests": [
+        "Physics",
+        "Math"
+    ],
+    "skills": [
+        "Calculus",
+        "Analysis"
+    ],
+    "goals": "Become a scientist"
+}
